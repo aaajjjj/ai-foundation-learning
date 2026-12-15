@@ -1,0 +1,12 @@
+# codebaton
+router.yaml
+.codebaton/
+.env
+# private account details
+.local/
+# python / os
+venv/
+tk/
+__pycache__/
+*.pyc
+.DS_Store

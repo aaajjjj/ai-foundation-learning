@@ -1,0 +1,22 @@
+2026-12-05 — Compare existing mobile apps against the learner's topics before choosing an architecture. Defer generated videos until after the core lesson experience.
+2026-12-05 — Require free ongoing study, generated lesson videos, topic and mixed random quizzes, retention practice, and source refresh. Recorded the syllabus and a proposed local-first prototype in AGENTS.md.
+2026-12-05T22:52:08+00:00 | codebaton | switched codex -> claude_code at 75% of 50%
+2026-12-05 — Learner refocused the project on content sourcing, simplification, refresh and interview readiness for AI engineer and FDE roles. Started deep research (5 tracks); 2 of 5 notes done, report pending.
+2026-12-05 — Wrote reports/AI engineering study and interview prep.md: recommend source spine + agent-written approved digests mirrored to Google Docs for NotebookLM, Anki/FSRS for retention, weekly source check, defer PWA; syllabus gaps flagged for learner approval.
+2026-12-05 — Learner: iPhone; approved syllabus additions (group 14 etc.); principle that learner only picks topics and agent delivers complete lessons. Wrote lessons/01-ai-engineer-role.md (draft).
+2026-12-05 — Connected Google Drive; created 'AI Fundamentals' folder and lesson 01 Google Doc for NotebookLM sync.
+2026-12-06 — Added 'Guide for NotebookLM' section (role, learner, video/quiz/chat rules) to lesson format; scripts/lesson_to_doc.py; replaced lesson 01 Doc (connector cannot edit Doc text in place).
+2026-12-06 — Wrote full course (00 guide, 01–14 lessons, 15 drill bank) with NotebookLM tutor instructions; uploaded all as Google Docs (ids in lessons/DRIVE.md); study order follows 00-course-guide A3.
+2026-12-06 — Confirmed AGENTS.md and Drive uploads; recommended using learner's NotebookLM Pro account via view-only folder share (pending email); offered to deepen lessons 01 and 13.
+2026-12-06 — Applied Codex reviews (recall vs hit rate fix, drills, 10-min session, running project), expanded 01/13, re-uploaded Docs, shared folder view-only with learner's Pro account.
+2026-12-13 — Video plan: keep lessons whole; per-lesson scoped video prompts (2–3 parts, ≤8 min) in video_prompts/ and Drive subfolder 'Video prompts'; lesson 02 pilot written.
+2026-12-13 — Lesson 02: added answer-finding, tokenizer families, default temperatures (checked docs); 02 prompts now 4 videos + chat prompts; re-uploaded.
+2026-12-13 — Reviewed 02 video prompts: removed fixed durations (NotebookLM decides), added hooks, priority-if-short, chat-template coverage, video-1 interview Q; lesson 02 gained chat-template example and fixed boss-fight temperature advice; re-uploaded.
+2026-12-13 — Applied ChatGPT review to 02 (sampling exercise in lesson; prompts: generation step first, on-screen answers, sampling centrepiece, 10-question drill). Held locally; not uploaded per learner.
+2026-12-13 — Final 02 refinements (bank/contextual representation example, airtight hooks, two-kinds-of-slowness drill); uploaded lesson 02 + prompts; 02 declared done.
+2026-12-13 — Chat prompts made generic and placeholder-free (one doc for all lessons; source selection scopes them); lesson files keep only lesson-specific drills.
+2026-12-13 — Chat teaching moved from NotebookLM to a Claude/ChatGPT project: project_instructions/tutor-instructions.md (sections with diagram + memory hook, 2 questions each, interview-ready gate, progress card) and setup-guide.md; Drive subfolder "Project instructions".
+2026-12-13 — Tutor instructions loosened per Codex review: core rule on top, adaptive pacing, direct answers to side questions, gate = teach-back + 3 interview questions (quiz/boss fight/interview round on command), FDE practice bounded to the lesson topic, progress card records exact misunderstandings. Drive files replaced.
+2026-12-13 — Tutor ends each message with a suggested next step (plain words also work); per-part check is now whichever of teach-back/changed constraint is still needed (Codex). Drive files replaced.
+2026-12-14 — Session check-in only (no content changes); HANDOFF confirmed current, Next unchanged (learner pilots lesson 02 in tutor project).
+2026-12-15T00:27:51+00:00 | codebaton | switched claude_code -> codex at 50% of 50%
